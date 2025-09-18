@@ -1,0 +1,79 @@
+.body {
+    font-weight: 500;
+    font-size: 18px;
+    background-color: #1b0030;
+}
+
+/* الموبايلات */
+@media (max-width: 768px) {
+    body {
+        font-size: 16px;
+        padding: 10px;
+    }
+
+    img {
+        width: 100%;
+        /* الصورة تاخد عرض الشاشة */
+    }
+}
+
+.header {
+    background-color: black;
+    font-size: 25px;
+    color: white;
+    font-weight: 600;
+    margin-top: -30px;
+    margin-left: -8px;
+}
+
+.p1 {
+    color: #7f5af0;
+    text-shadow: 1px 1px 10px #7f5af0;
+    text-align: center;
+    font-weight: 800;
+    font-size: 45px;
+    margin-top: 200px;
+    margin-bottom: 0px;
+}
+
+.p2 {
+    font-weight: 500;
+    font-size: 17px;
+    color: #7f5af0;
+    text-align: center;
+}
+
+.list1 {
+    color: white;
+
+}
+
+.img {
+    display: flex;
+    gap: 10px;
+    margin: 1px;
+    color: white;
+    text-shadow: 1px 1px 15px white;
+}
+
+
+.img1 {
+    width: 200px;
+    height: 200px;
+}
+
+
+.img2 {
+    width: 200px;
+    height: 200px;
+}
+
+.img3 {
+    width: 200px;
+    height: 200px;
+}
+
+.img4 {
+    width: 200px;
+    height: 200px;
+}
